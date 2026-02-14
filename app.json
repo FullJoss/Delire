@@ -1,0 +1,60 @@
+{
+  "expo": {
+    "name": "GenZ.Sc",
+    "slug": "GenZ.Sc",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "jjexpo",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.anonymous.JossBooK",
+      "enableProguardInReleaseBuilds": true,
+      "enableHermes": true,
+      "enableSplitAPKs": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ],
+      "expo-secure-store",
+      "expo-font",
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "fonts": {
+      "Poppins-Regular": "./assets/fonts/Poppins-Regular.ttf",
+      "Poppins-Bold": "./assets/fonts/Poppins-Regular.ttf"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "bf045157-4595-4aa0-bbe3-c41ab736e411"
+      }
+    },
+    "owner": "jossz"
+  }
+}
